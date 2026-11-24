@@ -109,7 +109,7 @@ Responses I genuinely appreciate: "I don't know yet," "I need to check with my t
 
 What I don't like: being pressured for immediate answers when it's not urgent, or being expected to have answers that require consulting others. Show up to meetings on time. Facilitate them well.
 
-If you want to check in on me, casual beats interrogative. "How are things going?" works. If I'm quiet, don't assume something is wrong — I'll surface problems when the timing is right. The worst thing you can do is not check in at all.
+If you want to check in on me, casual beats interrogative. "How are things going?" works. If I'm quiet, don't assume something is wrong — I'll surface problems once I've gathered enough information or confirmed my thinking. The worst thing you can do is not check in at all.
 
 ## Working Across Time Zones
 

@@ -24,6 +24,8 @@ I'll give you honest feedback, and I'll deliver it the way I'd want to receive i
 
 I'll share what I know. If I have context that helps you do your job better, you'll get it. I don't hoard information or play need-to-know games. And when the problem is genuinely hard, I'm not just clearing the path and walking away. I'll think through it with you, challenge your approach, and help you get unstuck.
 
+I don't lead from the org chart. When a release is going out late, I'm on the call. When the suite needs writing, I write some of it. I'll stay out of the work you own, but the hard nights we do together.
+
 If you're coming from a rough situation, I get it. I'll build an environment where you can do your best work, and I won't rush you while you learn to trust it.
 
 ## How I ask for feedback
@@ -68,7 +70,7 @@ If you're getting pulled in different directions by different people, that's exa
 
 We'll set delivery milestones together. I want your input on what's realistic. Once we agree, those are yours to hit. If something changes and the timeline is at risk, tell me early. Sometimes we adjust the plan. Sometimes we cut scope and hold the date. Sometimes we push through because the deadline isn't negotiable. I need to know where we stand early enough to make that call.
 
-Own your mistakes. I make them too, and when I get it wrong, I'll say so. I'm not going to pretend a bad call was the right one just because I'm the one who made it. What matters is that we learn from them and don't repeat the same ones. If you're making new mistakes, that usually means you're pushing yourself, and that's fine.
+Own your mistakes. I make them too, and when I get it wrong, I'll say so. I'm not going to pretend a bad call was the right one just because I'm the one who made it. What matters is that we learn from them and don't repeat the same ones. If you're making new mistakes, that usually means you're pushing yourself, and that's fine. When something I own breaks, I want to be the one who says so, before anyone has to find it. Then I go after why it got through. That's the tester in me: a defect is information about the system, not a verdict on a person.
 
 ## How I run teams
 
@@ -158,6 +160,8 @@ I'll also push back on asks that don't make sense, even from people above me. Re
 
 I've built teams from scratch and grown existing ones. When hiring, I'm looking for whether someone can do the work, be honest, and collaborate. Pedigree isn't what gets you on my team.
 
+I lead with Earth Green and Cool Blue, which means my blind spots are predictable. So I go looking for the Fiery Reds and Sunshine Yellows, the people who'll push for a decision before I'm comfortable or sell the idea I'd have left in a doc. A team that thinks like me just agrees with me faster. I do the same thing with AI: a second, different model reviews the first one's work, and when they disagree, a person decides. Same principle, different instrument.
+
 When a team is growing, the things that worked at three people don't always work at fifteen. I pay attention to when process needs to tighten up, when communication patterns need to change, and when roles need clearer definition. Scaling is its own skill and I've learned most of it the hard way.
 
 The flip side of scaling is surviving a contraction. At HomeAway, the org went full-stack and developers were expected to own their own testing. My team went from 22 to about 10 as the dedicated QA roles went away. We could have fought it or faded out. Instead, we found a need and leaned into it — CI/CD and Jenkins pipeline engineering. We went from being QA consultants at best to building a platform product that every engineering team depended on. We worked closely with the platform teams, earned respect through the work, and built something the org genuinely needed. That's the hardest kind of scaling — not adding people, but reinventing what your team is while keeping everyone employed and relevant.
@@ -227,6 +231,8 @@ I try to balance the day-to-day with the longer view. It's easy to get buried in
 I also believe there's an art and a science to how teams work. Process, metrics, and planning give you the data to make good decisions. But I also pay attention to the things that are harder to measure, the rhythm of a team, when something is off, when someone needs a different kind of challenge. Both matter. I use the data to inform decisions and instinct to catch what the data misses.
 
 ## Setting direction
+
+I watch which way the wind is blowing, gather the tools before I need them, and learn how to use them.
 
 I do my best strategic thinking when I can ground it in real signals. I look at where the pain is, where the risk is, and where we're leaving value on the table. That's how I build a roadmap. Customer-facing defects, release confidence, test coverage gaps, flaky pipelines, slow feedback loops — the data tells you where to invest if you're paying attention.
 
