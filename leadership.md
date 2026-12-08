@@ -164,6 +164,8 @@ I'll also push back on asks that don't make sense, even from people above me. Re
 
 I've built teams from scratch and grown existing ones. When hiring, I'm looking for whether someone can do the work, be honest, and collaborate. Pedigree isn't what gets you on my team.
 
+A question I ask in interviews and in 1:1s: what have you learned in the last six months? The only wrong answer is nothing. I'm listening for whether you light up talking about it, what you went and tried on your own, and where you go to learn.
+
 I lead with Earth Green and Cool Blue, which means my blind spots are predictable. So I go looking for the Fiery Reds and Sunshine Yellows, the people who'll push for a decision before I'm comfortable or sell the idea I'd have left in a doc. A team that thinks like me just agrees with me faster. I do the same thing with AI: a second, different model reviews the first one's work, and when they disagree, a person decides. Same principle, different instrument.
 
 When a team is growing, the things that worked at three people don't always work at fifteen. I pay attention to when process needs to tighten up, when communication patterns need to change, and when roles need clearer definition. Scaling is its own skill and I've learned most of it the hard way.
