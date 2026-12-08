@@ -72,6 +72,10 @@ We'll set delivery milestones together. I want your input on what's realistic. O
 
 Own your mistakes. I make them too, and when I get it wrong, I'll say so. I'm not going to pretend a bad call was the right one just because I'm the one who made it. What matters is that we learn from them and don't repeat the same ones. If you're making new mistakes, that usually means you're pushing yourself, and that's fine. When something I own breaks, I want to be the one who says so, before anyone has to find it. Then I go after why it got through. That's the tester in me: a defect is information about the system, not a verdict on a person.
 
+I want you using AI as part of the job. When I bring it to a team, I start with a few things you can do right away, and I want to see you doing them. In standup: I did this today and it worked. I did this and it didn't. Why didn't it work? The win is when you stop treating it as extra and say, that's part of my job now. I do that every day.
+
+We're QA people. We're skeptical, and that's good. Look at what it gives you. Do these test cases look good or not? If it's in your PR, you own it. I don't use it for everything either. And point it at the real problem. Most of the defects we find late are missed requirements, so I'd rather use AI to question a spec early than to crank out tests from a bad one.
+
 ## How I run teams
 
 I build focused teams where everyone knows what they're responsible for. Ambiguity in roles creates friction, so I try to define lanes clearly while leaving room for people to stretch into new areas when they're ready.
