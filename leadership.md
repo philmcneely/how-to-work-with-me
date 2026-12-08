@@ -74,7 +74,7 @@ Own your mistakes. I make them too, and when I get it wrong, I'll say so. I'm no
 
 I want you using AI as part of the job. When I bring it to a team, I start with a few things you can do right away, and I want to see you doing them. In standup: I did this today and it worked. I did this and it didn't. Why didn't it work? The win is when you stop treating it as extra and say, that's part of my job now. I do that every day.
 
-We're QA people. We're skeptical, and that's good. Look at what it gives you. Do these test cases look good or not? If it's in your PR, you own it. I don't use it for everything either. And point it at the real problem. Most of the defects we find late are missed requirements, so I'd rather use AI to question a spec early than to crank out tests from a bad one.
+We're engineers. We're skeptical, and that's good. Look at what it gives you. Do these test cases look good or not? If it's in your PR, you own it. I don't use it for everything either. And point it at the real problem. Most of the defects we find late are missed requirements, so I'd rather use AI to question a spec early than to crank out tests from a bad one.
 
 ## How I run teams
 
