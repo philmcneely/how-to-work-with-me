@@ -95,6 +95,8 @@ In areas where I'm still building expertise, I tend to listen and gather data be
 
 I learn by doing. Reading about something gets me oriented, but I don't really understand it until I've touched it, broken it, and put it back together. That's how the homelab started, that's how I picked up automation, and that's how I'm approaching AI now. Give me access and room to experiment and I'll get there faster than any course could take me.
 
+I keep up the same way: I built it. Everything I save or follow — Medium, Substack, YouTube, podcasts, Hacker News, LeadDev, GitHub, LinkedIn — lands in one pipeline and gets stored in a searchable knowledge store, where I can search all of it later. An agent reads each piece and asks: is this of interest, and should we take further action? That could be research, generating content off it, building it, or implementing it. It also filters out the duplicates. LinkedIn, I'm looking at you. From an action board, any item can trigger the next step: drop a story into our software factory, fill out the content backlog, or send it off to be a data point. I still review sources manually in case things get missed, but content is exploding, seemingly exponentially, and it's hard to keep up without help.
+
 ## Communication
 
 > एक हाथ से ताली नहीं बजती — *You can't clap with one hand* (Hindi)
