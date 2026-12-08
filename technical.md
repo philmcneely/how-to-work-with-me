@@ -46,6 +46,8 @@ What AI doesn't do well: judgment. Knowing what to test. Understanding why a use
 
 I'm building with AI, not waiting for it. AI-assisted test generation, defect diagnostics, pattern reuse from vector databases. The AI handles the mechanical work. The tester decides what matters. That's the right division of labor — for now.
 
+I point it at where we're actually slow, not at whatever's fun to automate. Keeping up was one: content is exploding, so I built a pipeline to read and triage it for me. Missed requirements were another. Most of the defects we find late in the process are missed requirements, so I built TestForge to read the spec and ask the questions early, before anyone writes a line of code. And if writing test cases took a day before and takes 30 minutes now with a good outcome, that's a big win.
+
 I'm also skeptical of hype cycles. Every few years the industry decides something will change everything — cloud, DevOps, microservices, AI. Each one changed some things. None of them changed everything. The pattern is always the same: overpromise, overcorrect, settle into the actual value. I try to skip the first two steps and go straight to the third.
 
 ## How I approach technical problems
