@@ -18,7 +18,7 @@ A standard doesn't mean we stop innovating. Try new tools, run the POC, bring ba
 
 **Start with a couple of teams.** A POC or two shows people what the change feels like before it's everyone's job.
 
-**Meet people where they are.** Testers who've only tested manually are often afraid of automation. The message is simple: testing has to go faster, growth is part of the job, and here's how this makes your life better. I taught automation for 11 years to people who'd never written code. Show them the power of it and most get on board fast. Testers already think in patterns, and automation is patterns.
+**Meet people where they are.** Testers who've only tested manually are often afraid of automation. The message is simple: testing has to go faster, growth is part of the job, and here's how this makes your life better. I can teach anyone automation. For 11 years I taught it to recently retired veterans whose computer experience was Google, Amazon and email — if I can do it with them, I can do it with a tester who already knows the product. Testers already think in patterns, and automation is patterns. Some get it in a week and some take months, and I keep coaching either way. The hard case isn't ability, it's someone who doesn't want to make the change. Then we talk about it plainly and work out a transition together, carefully, because they often carry domain knowledge we don't want to lose.
 
 **Make adoption visible.** Three things you can do immediately; show me in standup what worked and what didn't. The first win is "I did it, it worked, everybody should use it." The real win is "I took what you gave me and made it better — here's how," presented by them, to their peers.
 
