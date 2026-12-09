@@ -58,6 +58,20 @@ When the team wins, we celebrate as a team. If someone on another team says our 
 
 I also make sure the right people above me know. If your work made an impact, I'll make sure it's visible in the places that matter for your career — not just to me.
 
+## Reading the room
+
+Most problems on a team start as something nobody said out loud. Part of my job is noticing those before they turn into bigger problems.
+
+I pay attention to how people are doing, not just what they're shipping. If someone who usually pushes back goes quiet, or 1:1s keep getting canceled, or "everything's fine" comes back three weeks running, that tells me something. I won't pry, but I'll ask, and I'll keep asking.
+
+I learned the hard way that what I say and what you hear aren't always the same thing. I once lost a strong contributor because I thought we were on the same page about a promotion, and we weren't. Now, when something matters, I check what actually landed.
+
+People are different, so I don't manage everyone the same way. Some want public credit and some hate it. Some are coming from a team that burned them and need time before they trust a new one. I'll adjust how I work with you. The standards don't change.
+
+The people part matters most when things get hard. Letting someone go, a reorg, a layoff: I can't make those feel good, but I can make sure people are treated with respect and get real help landing somewhere. The manager I had to let go still talks to me, and later recommended me for a role. That's the bar I hold myself to.
+
+Former team members have said I gave them "product and emotional support." I take both halves of that seriously.
+
 ## What I expect from you
 
 Do the work. Try your best. Be honest about what you know and what you don't. I will never be upset that you don't know something. I'd rather hear "I'm not sure" than find out later we built on a bad assumption.

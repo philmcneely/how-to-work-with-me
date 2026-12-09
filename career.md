@@ -82,6 +82,9 @@ I've been active in the context-driven testing community for years. I attended C
 
 These weren't resume-padding conference attendance. CAST is where the people who shaped modern testing thinking — James Bach, Michael Bolton, Cem Kaner — present and debate. Being in those rooms, arguing about what testing actually is and how to do it better, is where a lot of my philosophy comes from.
 
+<p align="center"><img src="images/cast-2011-james-bach-paul-holland.jpg" alt="James Bach (left, bearded) and Paul Holland with microphones in front of the stage at CAST 2011, Lynnwood Convention Center" width="560"></p>
+<p align="center"><em>James Bach (left) and Paul Holland at CAST 2011 in Lynnwood, Washington. I took this one from the audience.</em></p>
+
 ## The thread through all of it
 
 Every role, every company, every tool change — the constant is this: I look at how something is being done, I figure out a better way to do it, and I build the thing that makes the better way repeatable. Then I teach other people how to use it.
